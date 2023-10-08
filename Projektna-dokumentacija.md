@@ -1,9 +1,7 @@
 # 1. Detaljna specifikacija projekta
 
 ## 1.1 Arhitektura sustava
-
-
-[![Prikaz u bazi](C:\Users\Antonio\Downloads\f7e7a816-81f0-4bb7-b2cd-2e06af595f0d.png)]C:\Users\Antonio\Downloads\f7e7a816-81f0-4bb7-b2cd-2e06af595f0d.png)
+[![image](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/10c64204-23be-419e-a2c3-2cc753c8c1d2)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/10c64204-23be-419e-a2c3-2cc753c8c1d2)
 
 ## 1.2 Funkcionalnost aplikacije
 ## 1.3 ERA model

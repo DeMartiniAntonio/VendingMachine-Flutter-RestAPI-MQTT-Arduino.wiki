@@ -1,4 +1,3 @@
 U dogovoru sa poduzećem Mobilisis dogovoren je projekt  za izradu aplikacije za "pametni" aparat za prodaju. Projekt se sastoji od mobilne aplikacije koja učitava QR kod za proizvod u aparatu za prodaju. Aplikacija se povezuje na API u cloudu, identificira se artikl i njegova cijena te aplikacija sa revoluta preuzima prethodno određeni iznos sa računa u svrhu kupovine. Zatim MQTT (okruženje za komunikaciju s Arduinom) šalje signal Arduino mikrokontroleru za uključivanje motora za izbacivanje željenog proizvoda. Pošto nemamo mogućnosti rada sa stvarnim aparatom za prodaju, Mobilisis je predložio da se uključi LED lampica željenog proizvoda. U nastavku se nalazi skica projektnog zadatka.
 
-
-[![RegistracijaUC](file:///C:/Users/Antonio/Downloads/Skica.jpeg)](file:///C:/Users/Antonio/Downloads/Skica.jpeg)
+[![Skica] (https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/df2b58ae-d654-4f5d-be5a-9d3acc325928)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/df2b58ae-d654-4f5d-be5a-9d3acc325928)

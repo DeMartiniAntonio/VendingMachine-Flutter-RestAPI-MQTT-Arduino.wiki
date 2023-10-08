@@ -3,7 +3,7 @@
 ## 1.1 Arhitektura sustava
 
 
-[![Prikaz u bazi](blob:https://air2218.atlassian.net/f7e7a816-81f0-4bb7-b2cd-2e06af595f0d#media-blob-url=true&id=ec3c5f37-6c34-44b9-852e-f500dd630728&collection=contentId-26771457&contextId=26771457&height=681&width=711&alt=)](blob:https://air2218.atlassian.net/f7e7a816-81f0-4bb7-b2cd-2e06af595f0d#media-blob-url=true&id=ec3c5f37-6c34-44b9-852e-f500dd630728&collection=contentId-26771457&contextId=26771457&height=681&width=711&alt=)
+[![Prikaz u bazi](C:\Users\Antonio\Downloads\f7e7a816-81f0-4bb7-b2cd-2e06af595f0d.png)]C:\Users\Antonio\Downloads\f7e7a816-81f0-4bb7-b2cd-2e06af595f0d.png)
 
 ## 1.2 Funkcionalnost aplikacije
 ## 1.3 ERA model

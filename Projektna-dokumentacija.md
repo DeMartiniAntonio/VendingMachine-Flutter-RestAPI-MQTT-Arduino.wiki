@@ -3,9 +3,7 @@
 ## 1.1 Arhitektura sustava
 [![image](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/10c64204-23be-419e-a2c3-2cc753c8c1d2)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/10c64204-23be-419e-a2c3-2cc753c8c1d2)
 
-Slika prikazuje arhitekturu sustava koji omogućuje korisnicima da putem mobilne aplikacije skeniraju QR kod za proizvod. Nakon skeniranja, aplikacija se povezuje na API koji se nalazi u cloudu. API služi kao posrednik između mobilne aplikacije i ostalih dijelova sustava.
-
-Kada mobilna aplikacija uspostavi vezu s API-jem, šalje zahtjev za podacima o proizvodu. API pristupa bazi podataka kako bi dobio potrebne informacije, poput cijene proizvoda. Nakon što API dobije podatke o proizvodu, šalje ih natrag u mobilnu aplikaciju.
+Slika prikazuje arhitekturu sustava. Mobilna aplikacija omogućuje korisnicima da putem mobilne aplikacije skeniraju QR kod na aparatu za prodaju. Komunikacija aplikacije s bazom i MQTT-om pomoću API upita. API upitima aplikacija izvršava funkciju registracije korisnika, prijave korisnika, identificiranje aparata za prodaju na kojoj je korisnik skenirao kod u svrhu kupovine na tom aparatu, dohvaćanje cijene proizvoda te nakon uspješnog plaćanja, šalje se signal za izbacivanje proizvoda korisniku.
 
 Kada korisnik odabere da želi izvršiti plaćanje, mobilna aplikacija koristi integraciju s Revolutom za procesiranje plaćanja. Mobilna aplikacija šalje odgovarajući zahtjev prema Revolut API-ju s podacima o plaćanju. Revolut API provjerava valjanost podataka i izvršava plaćanje s korisnikovog računa. Nakon što je plaćanje uspješno provedeno, MQTT protokol šalje signal Arduino mikrokontroleru. Mikrokontroler je povezan s fizičkim uređajem u našem slučaju LED lampicom koja simbolizira izvršenu transakciju. Kada Arduino mikrokontroler primi signal putem MQTT-a, aktivira se LED lampica kako bi vizualno prikazao da je transakcija uspješno izvršena.
 
@@ -16,11 +14,10 @@ Osim mobilne aplikacije, postoji i web aplikacija namijenjena administratorima s
 **Mobilna aplikacija**
 
 1. Registracija
-  * Korisnik pri registraciji upisuje ime, prezime, email te lozinku koju upisuje dva puta kako bi se     potvrdio unos i izbjegao slučajno krivi unos
+  * Korisnik pri registraciji upisuje ime, prezime, email te lozinku koju upisuje dva puta kako bi se potvrdio unos i izbjegao slučajno krivi unos
 
 2. Login
 * Korisnik se prijavljuje s korisničkim imenom i lozinkom
-* Moguća je prijava s Google računom ili Facebook računom
 
 3. Skeniranje QR koda
 * Korisnik pristaje dati aplikaciji pristup kameri
@@ -28,8 +25,8 @@ Osim mobilne aplikacije, postoji i web aplikacija namijenjena administratorima s
 
 4. Plaćanje
 * Korisnik odabire način plaćanja
-* Postoje tri vrste plaćanja: Revolut, Stripe i Braintree plaćanje
-* Sve tri vrste plaćanja modularno su integrirane u aplikaciju, što uveliko olakšava dodavanje novog modula tj. novog načina plaćanja.   
+* Plačanje se izvršava putem Revoluta
+* Sve tri vrste plaćanja modularno su integrirane u aplikaciju, što uvelike olakšava dodavanje novog modula tj. novog načina plaćanja.   
 
 **UI**
 1. Prijava
@@ -89,7 +86,7 @@ Kartica “Events” prikazuje sve uređaje te omogućuje pretragu uređaja u se
 
 [![image](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/6eb52b5b-a7c4-4198-a6fd-a15025d25d55)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/6eb52b5b-a7c4-4198-a6fd-a15025d25d55)
 
-**Events**
+**Statistics**
 
 Klikom na karticu “Statistics” otvara se prozor gdje će se ispisivati statistika vezana uz podatke koje ćemo dobivati od uređaja kao npr. najčešće vrijeme korištenja uređaja…
 

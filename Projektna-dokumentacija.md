@@ -280,18 +280,17 @@ https://air2218.mobilisis.hr/api/api/VendingMachine?id=15&ForDelete=device
 
 ## 2.3 Mobilna aplikacija
 
+* Login funkcionalnost u mobilnoj aplikaciji služi korisniku da se prijavi u aplikaciju kako bi mogao nastaviti sa kupovinom željenog proizvoda. Prilikom prijave, trebaju biti uneseni validni podatci. Ukoliko korisnik ne postoji u bazi aplikacija ispisuje grešku.
 
-[![login](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/05910f27-66e0-4d2c-9839-8ade807348e8)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/05910f27-66e0-4d2c-9839-8ade807348e8)
+[![login](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/919274d8-2a12-43ca-adc0-2536460e8413)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/919274d8-2a12-43ca-adc0-2536460e8413)
 
-[![loginfail](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/9eacd4a0-8e91-4950-8bf0-b9a32e6d1ac2)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/9eacd4a0-8e91-4950-8bf0-b9a32e6d1ac2)
+* Korisnik koji prvi put pokreće aplikaciju se treba registrirati. Prilikom registracije korisnik treba unijeti dobre podatke. Ukoliko je loš format maila, polje lozinke i ponovljene lozinke nisu identične ili u bazi postoji korisnik sa istim mailom, aplikacija izbacuje grešku i korisniku nudi priliku da upiše ispravne podatke.
 
-[![registracija](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/2a6f9fed-9531-40e4-a64b-2bf5ef60c667)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/2a6f9fed-9531-40e4-a64b-2bf5ef60c667)
+[![registracija](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/b95ac5f2-e516-428b-9b1a-5d2884da5845)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/b95ac5f2-e516-428b-9b1a-5d2884da5845)
 
-[![registracijaFailMail](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/b5699aaa-add9-4ed1-9f73-d6cbf3ef3a6c)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/b5699aaa-add9-4ed1-9f73-d6cbf3ef3a6c)
+* Nakon uspješne prijave korisnik se može odjaviti sa aplikacije ili može skenirati QR kod na uređaju kod kojeg se nalazi i želi kupiti proizvod.
 
-[![qrcodescane](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/9b41434d-e59a-470d-b758-1691bece0947)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/9b41434d-e59a-470d-b758-1691bece0947)
-
-[![qrcodescane2](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/b6eed4df-3c32-4625-a3b5-cc36a6e5c0d8)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/b6eed4df-3c32-4625-a3b5-cc36a6e5c0d8)
+[![q](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/ac7843a4-16f9-4bf6-8b93-cca9531e315f)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/ac7843a4-16f9-4bf6-8b93-cca9531e315f)
 
 [![payment](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/f748c45f-af97-4ff9-9fb9-5d8c656d5a93)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/f748c45f-af97-4ff9-9fb9-5d8c656d5a93)
 

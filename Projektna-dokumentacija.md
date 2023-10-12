@@ -295,16 +295,16 @@ https://air2218.mobilisis.hr/api/api/VendingMachine?id=15&ForDelete=device
 
 [![payment](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/f748c45f-af97-4ff9-9fb9-5d8c656d5a93)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/f748c45f-af97-4ff9-9fb9-5d8c656d5a93)
 
-[![payment2](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/723c4138-cf51-4495-b65f-ff549ddc6037)]
-(https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/723c4138-cf51-4495-b65f-ff549ddc6037)
-[![payment3](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/7ab88d33-b5ee-4662-9ff7-aecbcf0a64d8)]
-(https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/7ab88d33-b5ee-4662-9ff7-aecbcf0a64d8)
-[![payment4](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/0a8eb7df-e1a5-4e43-89bf-7976dbe53876)]
-https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/0a8eb7df-e1a5-4e43-89bf-7976dbe53876)
+[![payment2](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/db17cc38-1f42-4bb5-a519-3cf1681ac43b)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/db17cc38-1f42-4bb5-a519-3cf1681ac43b)
 
+[![payment3](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/2712320d-3cea-4812-96ad-bcd91053ebc9)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/2712320d-3cea-4812-96ad-bcd91053ebc9)
 
+[![payment4](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/7d6cc0e1-e2f3-48e6-9c12-627d899ac463)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/7d6cc0e1-e2f3-48e6-9c12-627d899ac463)
 
 ## 2.4 Revolut
+
+[![revolut](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/c9e9a796-e403-4408-ade8-3d92c5584306)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/c9e9a796-e403-4408-ade8-3d92c5584306)
+
 ## 2.5 MQTT
 
 MQTT je otvoreni protokol za razmjenu poruka koji mrežnim klijentima s ograničenim resursima pruža jednostavan način za distribuciju telemetrijskih informacija u okruženjima niske propusnosti. MQTT je stvoren kao protokol s malim opterećenjem kako bi se prilagodio propusnosti i CPU ograničenjima, Dizajniran za rad u ugrađenom okruženju gdje može pružiti pouzdan i učinkovit put za komunikaciju. MQTT je dobar izbor za bežične mreže koje imaju različite razine kašnjenja zbog povremenih ograničenja propusnosti ili nepouzdanih veza. Protokol ima primjenu u industrijama od automobilske preko energetske do telekomunikacija.

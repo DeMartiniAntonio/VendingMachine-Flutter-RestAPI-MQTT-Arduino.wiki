@@ -279,6 +279,31 @@ Primjer zahtjeva za brisanje zapisa u tablici Devices kojemu je ID jednak 15:
 https://air2218.mobilisis.hr/api/api/VendingMachine?id=15&ForDelete=device
 
 ## 2.3 Mobilna aplikacija
+
+
+[![login](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/05910f27-66e0-4d2c-9839-8ade807348e8)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/05910f27-66e0-4d2c-9839-8ade807348e8)
+
+[![loginfail](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/9eacd4a0-8e91-4950-8bf0-b9a32e6d1ac2)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/9eacd4a0-8e91-4950-8bf0-b9a32e6d1ac2)
+
+[![registracija](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/2a6f9fed-9531-40e4-a64b-2bf5ef60c667)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/2a6f9fed-9531-40e4-a64b-2bf5ef60c667)
+
+[![registracijaFailMail](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/b5699aaa-add9-4ed1-9f73-d6cbf3ef3a6c)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/b5699aaa-add9-4ed1-9f73-d6cbf3ef3a6c)
+
+[![qrcodescane](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/9b41434d-e59a-470d-b758-1691bece0947)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/9b41434d-e59a-470d-b758-1691bece0947)
+
+[![qrcodescane2](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/b6eed4df-3c32-4625-a3b5-cc36a6e5c0d8)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/b6eed4df-3c32-4625-a3b5-cc36a6e5c0d8)
+
+[![payment](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/f748c45f-af97-4ff9-9fb9-5d8c656d5a93)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/f748c45f-af97-4ff9-9fb9-5d8c656d5a93)
+
+[![payment2](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/723c4138-cf51-4495-b65f-ff549ddc6037)]
+(https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/723c4138-cf51-4495-b65f-ff549ddc6037)
+[![payment3](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/7ab88d33-b5ee-4662-9ff7-aecbcf0a64d8)]
+(https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/7ab88d33-b5ee-4662-9ff7-aecbcf0a64d8)
+[![payment4](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/0a8eb7df-e1a5-4e43-89bf-7976dbe53876)]
+https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/0a8eb7df-e1a5-4e43-89bf-7976dbe53876)
+
+
+
 ## 2.4 Revolut
 ## 2.5 MQTT
 

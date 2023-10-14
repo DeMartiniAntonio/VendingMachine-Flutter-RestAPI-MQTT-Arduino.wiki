@@ -292,6 +292,9 @@ https://air2218.mobilisis.hr/api/api/VendingMachine?id=15&ForDelete=device
 
 [![q](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/ac7843a4-16f9-4bf6-8b93-cca9531e315f)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/ac7843a4-16f9-4bf6-8b93-cca9531e315f)
 
+* Nakon uspješnog skeniranja QR koda i identificiranja uređaja, aplikacija nudi korisniku opciju plaćanja. Implementirano je Revolut plaćanje gdje se poziva API za poziv order-a u kojem se šalju sve potrebne informacije te se za rensponse dobije linka na kojem se plaćanje izvršava. Korisnikovom uplatom se dobije Revolut API odgovor o uspješnom plaćanju nakon kojeg se šalje MQTT signal za izbacivanjem proizvoda iz aparata.  
+* Dodan je i template za drugu opciju za kartično plaćanje koje se može dovršiti ovisno o željenoj potrebi.
+ 
 [![payment](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/f748c45f-af97-4ff9-9fb9-5d8c656d5a93)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/f748c45f-af97-4ff9-9fb9-5d8c656d5a93)
 
 [![payment2](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/db17cc38-1f42-4bb5-a519-3cf1681ac43b)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/db17cc38-1f42-4bb5-a519-3cf1681ac43b)
@@ -300,11 +303,8 @@ https://air2218.mobilisis.hr/api/api/VendingMachine?id=15&ForDelete=device
 
 [![payment4](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/7d6cc0e1-e2f3-48e6-9c12-627d899ac463)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/7d6cc0e1-e2f3-48e6-9c12-627d899ac463)
 
-## 2.4 Revolut
 
-[![revolut](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/c9e9a796-e403-4408-ade8-3d92c5584306)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/c9e9a796-e403-4408-ade8-3d92c5584306)
-
-## 2.5 MQTT
+## 2.4 MQTT
 
 MQTT je otvoreni protokol za razmjenu poruka koji mrežnim klijentima s ograničenim resursima pruža jednostavan način za distribuciju telemetrijskih informacija u okruženjima niske propusnosti. MQTT je stvoren kao protokol s malim opterećenjem kako bi se prilagodio propusnosti i CPU ograničenjima, Dizajniran za rad u ugrađenom okruženju gdje može pružiti pouzdan i učinkovit put za komunikaciju. MQTT je dobar izbor za bežične mreže koje imaju različite razine kašnjenja zbog povremenih ograničenja propusnosti ili nepouzdanih veza. Protokol ima primjenu u industrijama od automobilske preko energetske do telekomunikacija.
 
@@ -320,7 +320,7 @@ MQTT sesija podijeljena je u četiri faze: connection, authentication, communica
 
 U projektu se koristi MQTT za komunikaciju između aplikacije i vending machine. Nakon izvršene transakcije, MQTT će poslati poruku željenom uređaju (ESP8266) koji je proizvod kupljen u toj transakciji.  
  
-## 2.6 Arduino
+## 2.5 Arduino
 Arduino je open-source platforma za izradu raznih elektroničkih projekata. Arduino se sastoji od mikrokontrolera (fizička programibilna pločica) i IDE, programersko okruženje u obliku računalnog softvera koji kompilirani programski kod šalje mikrokontroleru. Mikrokontroler se sastoji od mnogo elemenata koji čine Arduino multifunkcionalnim sklopovljem. Arduino kontroler se može napajati preko računala putem USB-a te ovisno o verzijama mikrokontrolera izvori mogu biti baterija ili drugi izvori koji daju napon manji od 20 volti. Kontroler s vanjskim svijetom komunicira putem pinova. Na pinove se mogu spojiti razni senzori, gumbi, LED diode, elektromotori, display, zvučnici i tako dalje. Pinovi se dijele na uzemljenje (GND), pinovi većeg napona (5V i 3.3V), analogni (idealni za senzore) i digitalni (idealni za elemente koji imaju vrijednosti 0 ili 1, recimo LED dioda radi ili ne radi). Glavni element mikrokontrolera je integrirani krug koji predstavlja mozak same pločice koji definira mogućnosti samog mikrokontrolera.   
 
 Za realizaciju projekta koristimo Arduino ESP8266. Za razliku od drugih Arduino mikrokontrolera, ESP8266 sadrži WiFi adapter za komunikaciju. Primanjem naredbe od MQTT-a, mikrokontroler očitava koji od svojih outputa treba aktivirati kako bi se dobio željeni artikl. U skladu sa trenutnim mogućnostima je dogovoreno kako će se prikazivanje izvršene transakcije prikazivati pomoću LED dioda.

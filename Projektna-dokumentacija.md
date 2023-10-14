@@ -293,11 +293,12 @@ https://air2218.mobilisis.hr/api/api/VendingMachine?id=15&ForDelete=device
 [![q](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/ac7843a4-16f9-4bf6-8b93-cca9531e315f)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/ac7843a4-16f9-4bf6-8b93-cca9531e315f)
 
 * Nakon uspješnog skeniranja QR koda i identificiranja uređaja, aplikacija nudi korisniku opciju plaćanja. Implementirano je Revolut plaćanje gdje se poziva API za poziv order-a u kojem se šalju sve potrebne informacije te se za rensponse dobije linka na kojem se plaćanje izvršava. Korisnikovom uplatom se dobije Revolut API odgovor o uspješnom plaćanju nakon kojeg se šalje MQTT signal za izbacivanjem proizvoda iz aparata.  
-* Dodan je i template za drugu opciju za kartično plaćanje koje se može dovršiti ovisno o željenoj potrebi.
  
 [![payment](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/f748c45f-af97-4ff9-9fb9-5d8c656d5a93)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/f748c45f-af97-4ff9-9fb9-5d8c656d5a93)
 
 [![payment2](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/db17cc38-1f42-4bb5-a519-3cf1681ac43b)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/db17cc38-1f42-4bb5-a519-3cf1681ac43b)
+
+* Dodan je i template za drugu opciju za kartično plaćanje koje se može dovršiti ovisno o željenoj potrebi.
 
 [![payment3](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/2712320d-3cea-4812-96ad-bcd91053ebc9)](https://github.com/DeMartiniAntonio/AIRprojekt/assets/138670593/2712320d-3cea-4812-96ad-bcd91053ebc9)
 
